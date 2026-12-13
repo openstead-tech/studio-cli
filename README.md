@@ -176,3 +176,7 @@ fix(cli): handle linked projects without cached service versions
 ## License
 
 Supabase CLI packages are released under the MIT license.
+
+## Openstead Studio
+
+See the [Openstead Studio setup guide](openstead/README.md) for local Studio configuration.
